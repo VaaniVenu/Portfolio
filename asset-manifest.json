@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Portfolio/static/css/main.3e5ffbbc.css",
+    "main.js": "/Portfolio/static/js/main.cdfbcd94.js",
+    "static/media/Vaani_CV.pdf": "/Portfolio/static/media/Vaani_CV.acb71faf362f642c8ecb.pdf",
+    "static/media/profilePic.jpeg": "/Portfolio/static/media/profilePic.9cef18f919067b28e6e0.jpeg",
+    "index.html": "/Portfolio/index.html",
+    "main.3e5ffbbc.css.map": "/Portfolio/static/css/main.3e5ffbbc.css.map",
+    "main.cdfbcd94.js.map": "/Portfolio/static/js/main.cdfbcd94.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3e5ffbbc.css",
+    "static/js/main.cdfbcd94.js"
+  ]
+}
