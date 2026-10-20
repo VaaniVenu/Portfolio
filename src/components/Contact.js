@@ -44,7 +44,7 @@ function Contact() {
                 </a>
 
                 <a
-                    href="https://github.com/your-github"
+                    href="https://github.com/VaaniVenu"
                     target="_blank"
                     rel="noreferrer"
                     className="contact-card"
